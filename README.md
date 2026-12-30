@@ -2,7 +2,7 @@
 
 A Computer Science graduate from Golestan University and Software Developer focused on building modern web applications with React and TypeScript. I enjoy turning ideas and business problems into practical, maintainable software products, from e-commerce platforms and management systems to AI-powered applications. I care about clean interfaces, thoughtful architecture, and building products that are genuinely useful.
 
----
+
 
 ## Tech Stack
 
@@ -10,7 +10,7 @@ A Computer Science graduate from Golestan University and Software Developer focu
   <img src="https://skillicons.dev/icons?i=html,css,tailwind,javascript,typescript,react,nextjs,postgres,linux,docker,git,github,mongodb" alt="Tech Stack">
 </p>
 
----
+
 
 ## Projects
 
@@ -194,7 +194,8 @@ Quera.org · July 2024
 <td align="center" width="50%">
 <img src="./assets/certificates/Advanced Algorithmic Thinking and Data Structure.jpg" width="100%" alt="Advanced Algorithmic Thinking and Data Structure">
 <br>
-<strong>Advanced Algorithmic Thinking and Data Structure</strong>
+<strong>Advanced Algorithmic Thinking
+  and Data Structure</strong>
 <br>
 Score: <strong>Good</strong>
 <br>
