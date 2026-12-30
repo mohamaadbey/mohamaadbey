@@ -6,17 +6,17 @@ A Computer Science graduate from Golestan University and Software Developer focu
 
 ## Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,javascript,typescript,react,nextjs,postgres,linux,docker,git,github,mongodb" alt="Tech Stack" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,tailwind,javascript,typescript,react,nextjs,postgres,linux,docker,git,github,mongodb](https://skillicons.dev/icons?i=html,css,tailwind,javascript,typescript,react,nextjs,postgres,linux,docker,git,github,mongodb)" alt="Tech Stack" />
+\</p>
 
 ---
 
 ## Projects
 
-<table>
-<tr>
-<td bgcolor="#ffffff">
+\<table>
+\<tr>
+\<td bgcolor="#ffffff">
 
 ### 🎓 Learning Management System
 
@@ -34,21 +34,21 @@ A learning management platform designed to manage courses, users, educational co
 
 React · TypeScript · Express · PostgreSQL · Tailwind CSS · JWT · Socket.IO
 
-<br>
+\<br>
 
-<a href="https://github.com/mohamaadbey/lms">
-  <img src="https://img.shields.io/badge/GitHub%20Repository-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository">
-</a>
+\<a href="[https://github.com/mohamaadbey/lms](https://github.com/mohamaadbey/lms)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub%20Repository-111111?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub%20Repository-111111?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Repository">
+\</a>
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
-<br>
+\<br>
 
-<table>
-<tr>
-<td bgcolor="#f6f8fa">
+\<table>
+\<tr>
+\<td bgcolor="#f6f8fa">
 
 ### 🛍️ Pakmart — E-commerce Platform
 
@@ -66,21 +66,21 @@ A modern Persian e-commerce platform for cosmetics, personal care, and hygiene p
 
 React · TypeScript · Vite · Tailwind CSS · PostgreSQL · REST API · Docker
 
-<br>
+\<br>
 
-<a href="https://pakmart.org">
-  <img src="https://img.shields.io/badge/Live%20Demo-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo">
-</a>
+\<a href="[https://pakmart.org](https://pakmart.org)">
+&#x20; \<img src="[https://img.shields.io/badge/Live%20Demo-111111?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live%20Demo-111111?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Live Demo">
+\</a>
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
-<br>
+\<br>
 
-<table>
-<tr>
-<td bgcolor="#ffffff">
+\<table>
+\<tr>
+\<td bgcolor="#ffffff">
 
 ### Kavich Café — Digital Menu
 
@@ -97,21 +97,21 @@ A responsive single-page digital menu designed for a restaurant, focused on fast
 
 HTML · CSS · JavaScript
 
-<br>
+\<br>
 
-<a href="https://kavich1.ir">
-  <img src="https://img.shields.io/badge/Live%20Demo-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo">
-</a>
+\<a href="[https://kavich1.ir](https://kavich1.ir)">
+&#x20; \<img src="[https://img.shields.io/badge/Live%20Demo-111111?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live%20Demo-111111?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Live Demo">
+\</a>
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
-<br>
+\<br>
 
-<table>
-<tr>
-<td bgcolor="#f6f8fa">
+\<table>
+\<tr>
+\<td bgcolor="#f6f8fa">
 
 ### ✦ Personal Portfolio
 
@@ -129,21 +129,21 @@ A personal portfolio website designed to showcase my projects, technical experie
 
 Next.js · React · TypeScript · Tailwind CSS
 
-<br>
+\<br>
 
-<a href="https://mohamaadbey.github.io/asciiPortfolio">
-  <img src="https://img.shields.io/badge/Live%20Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio">
-</a>
+\<a href="[https://mohamaadbey.github.io/asciiPortfolio](https://mohamaadbey.github.io/asciiPortfolio)">
+&#x20; \<img src="[https://img.shields.io/badge/Live%20Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live%20Portfolio-111111?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Live Portfolio">
+\</a>
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
-<br>
+\<br>
 
-<table>
-<tr>
-<td bgcolor="#292929">
+\<table>
+\<tr>
+\<td bgcolor="#292929">
 
 ### 📦 Anbarchi — AI Inventory Manager
 
@@ -161,36 +161,15 @@ An inventory management platform designed to help cafés and businesses track st
 
 React · TypeScript · Vite · Tailwind CSS · shadcn/ui · Express · PostgreSQL · Drizzle ORM · Docker
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
 ## Certificates
 
-<table>
-<tr>
-<td align="center" width="40%">
-  <img src="./assets/certificates/algorithmic thinking.jpg" width="400" alt="Fundamentals of Python Programming and Algorithm Thinking">
-  <br>
-  <strong>Fundamentals of Python Programming and Algorithm Thinking</strong>
-  <br>
-  Score: <strong>Good</strong>
-  <br>
-  Quera.org · July 2024
-</td>
-<td align="center" width="40%">
-  <img src="./assets/certificates/Advanced Algorithmic Thinking and Data Structure.jpg" width="400" alt="Advanced Algorithmic Thinking and Data Structure">
-  <br>
-  <strong>Advanced Algorithmic Thinking and Data Structure</strong>
-  <br>
-  Score: <strong>Good</strong>
-  <br>
-  Quera.org · October 2026
-</td>
-</tr>
-</table>
+\<table> \<tr> \<td align="center" width="40%">   \<img src="./assets/certificates/algorithmic thinking.jpg" width="400" alt="Fundamentals of Python Programming and Algorithm Thinking">   \<br>   \<strong>Fundamentals of Python Programming and Algorithm Thinking\</strong>   \<br>   Score: \<strong>Good\</strong>   \<br>   Quera.org · July 2024 \</td> \<td align="center" width="40%">   \<img src="./assets/certificates/Advanced Algorithmic Thinking and Data Structure.jpg" width="400" alt="Advanced Algorithmic Thinking and Data Structure">   \<br>   \<strong>Advanced Algorithmic Thinking and Data Structure\</strong>   \<br>   Score: \<strong>Good\</strong>   \<br>   Quera.org · October 2026 \</td> \</tr> \</table>
 
 ---
 
@@ -198,7 +177,6 @@ React · TypeScript · Vite · Tailwind CSS · shadcn/ui · Express · PostgreSQ
 
 Have a **project** in mind or want to **connect**? Feel free to reach out.
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mohamaadbey)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/melancholiccloud)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamaadbey)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mmwd13988@gmail.com)
+
+
+\
